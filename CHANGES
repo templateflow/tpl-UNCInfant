@@ -1,0 +1,13 @@
+## Wed Dec  9 00:00:00 2026 - T1w values from UNC's files; coordinate codes; label storage
+The nine T1w images (T1w, desc-brain_T1w and desc-cerebrum_T1w of each cohort) hold UNC's values
+again: the int16 integers of infant-{neo,1yr,2yr}-withSkull.nii, -withCerebellum.nii and
+infant-{neo,1yr,2yr}.nii (UNCInfant012Atlas_20140325.tar.gz, release V2.3; the files of release
+V2.6 hold the same data), stored with scl_slope 1 (scripts/restore_t1w.py). The copies of 2020
+held trunc(1e4 x / P99.9(x)) of those values, with a different factor for each file; no two
+values were merged, so only the scale changes.
+The sform and qform of all 39 images now carry code 5 (template) instead of 4 (MNI152): the UNC
+infant atlases are in coordinate systems of their own, one per age, not MNI-152's.
+scripts/set_xform_codes.py changes only those two header fields.
+The six discrete segmentations (atlas-AAL and desc-cerebrum of each cohort) are stored as int16
+without scaling instead of uint8 (scripts/set_storage.py), the storage of every TemplateFlow
+segmentation; their labels are the same. The other images keep their data bit for bit.
