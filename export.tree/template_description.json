@@ -1,0 +1,78 @@
+{
+  "Authors": [
+    "Shi F",
+    "Yap PT",
+    "Wu G",
+    "Jia H",
+    "Gilmore JH",
+    "Lin W",
+    "Shen D"
+  ],
+  "Acknowledgements": "Curated and added to TemplateFlow by Esteban O",
+  "BIDSVersion": "1.11.0",
+  "HowToAcknowledge": "The first publication indexed by the ReferencesAndLinks field should be referenced when using this atlas",
+  "Identifier": "UNCInfant",
+  "License": "CC-BY-4.0",
+  "Name": "UNC Infant 0-1-2 Atlases",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0018746",
+    "http://www.nitrc.org/projects/pediatricatlas"
+  ],
+  "TemplateFlowVersion": "2.0.0",
+  "Species": "Homo sapiens",
+  "Version": "2.6",
+  "cohort": {
+    "1": {
+      "name": "neonate",
+      "age": [
+        38.7,
+        46.4
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual",
+      "samplesize": 95,
+      "sex": "56M/39F"
+    },
+    "2": {
+      "name": "1-year-old",
+      "age": [
+        87.9,
+        109.1
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual",
+      "samplesize": 95,
+      "sex": "56M/39F"
+    },
+    "3": {
+      "name": "2-year-old",
+      "age": [
+        131.4,
+        163.4
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual",
+      "samplesize": 95,
+      "sex": "56M/39F"
+    }
+  },
+  "res": {
+    "1": {
+      "origin": [
+        -89.0,
+        -125.0,
+        -71.0
+      ],
+      "shape": [
+        181,
+        217,
+        181
+      ],
+      "zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}
