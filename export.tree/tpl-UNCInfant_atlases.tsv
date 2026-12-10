@@ -1,2 +1,0 @@
-atlas_id	name	license	description	authors	curators	references_and_links	readme
-atlas-AAL	Infant AAL atlas	CC-BY-4.0	Brain parcellation maps of the UNC 0-1-2 infant atlases, one for each age group: the 90 regions of the AAL atlas (Tzourio-Mazoyer et al., 2002).	["Shi F", "Yap PT", "Wu G", "Jia H", "Gilmore JH", "Lin W", "Shen D"]	["Esteban O"]	["https://doi.org/10.1371/journal.pone.0018746", "https://doi.org/10.1006/nimg.2001.0978", "https://www.nitrc.org/projects/pediatricatlas"]	docs/atlases/AAL.md
