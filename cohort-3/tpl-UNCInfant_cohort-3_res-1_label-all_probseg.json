@@ -1,0 +1,3 @@
+{
+  "Description": "The average segmentation of the UNC atlases (infant-*-avgseg.nii, values 0 to 250) divided by 250 (formerly desc-avgseg): approximately (10 CSF + 150 GM + 250 WM) / 250, where CSF, GM and WM are this cohort's label-CSF, label-GM and label-WM probseg maps and 10, 150 and 250 the values of CSF, gray matter and white matter in the template's desc-cerebrum segmentation. An average of label values (0, 0.04, 0.6 and 1), not a probability."
+}
